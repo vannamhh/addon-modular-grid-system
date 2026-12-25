@@ -16,7 +16,7 @@
     "grid",
     "rhythm"
   ],
-  "author": "BMad",
+  "author": "Hoang Nam (https://github.com/vannamhh)",
   "license": "MIT",
   "devDependencies": {
     "@crxjs/vite-plugin": "^2.2.1",
