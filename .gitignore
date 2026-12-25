@@ -15,8 +15,9 @@ node_modules/
 .env
 .env.local
 
-# BMAD artifacts (keep in repo)
-# .bmad/
+# BMad tooling
+.bmad/
+.github/chatmodes/
 
 # Git internals
 .git/

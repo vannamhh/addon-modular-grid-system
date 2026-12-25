@@ -1,9 +1,0 @@
-installation:
-  version: 6.0.0-alpha.12
-  installDate: '2025-11-21T17:09:51.167Z'
-  lastUpdated: '2025-11-21T17:09:51.167Z'
-modules:
-  - core
-  - bmm
-ides:
-  - github-copilot
