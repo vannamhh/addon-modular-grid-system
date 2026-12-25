@@ -76,4 +76,4 @@ Hoang Nam (https://github.com/vannamhh)
 
 ## License
 
-`package.json` declares the MIT license. The repository does not include a license file yet.
+MIT. See [LICENSE](LICENSE).
